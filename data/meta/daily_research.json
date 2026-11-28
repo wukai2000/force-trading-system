@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-27T19:52:01Z",
+  "as_of": "2026-11-28T18:44:22Z",
   "protocol_id": "FORCE_PROTOCOL_v1.0",
   "cannot_promote": true,
   "promotion": "NOT_PERMITTED",
@@ -124,14 +124,14 @@
           "DGS10": {
             "ok": true,
             "short": "us_10y",
-            "rows": 16209,
-            "last": "2026-11-24"
+            "rows": 16210,
+            "last": "2026-11-25"
           },
           "DGS2": {
             "ok": true,
             "short": "us_2y",
-            "rows": 12617,
-            "last": "2026-11-24"
+            "rows": 12618,
+            "last": "2026-11-25"
           },
           "FYONET": {
             "ok": true,
@@ -156,14 +156,14 @@
           "T10Y2Y": {
             "ok": true,
             "short": "t10y2y",
-            "rows": 12618,
-            "last": "2026-11-25"
+            "rows": 12619,
+            "last": "2026-11-27"
           },
           "DFII10": {
             "ok": true,
             "short": "dfii10",
-            "rows": 5978,
-            "last": "2026-11-24"
+            "rows": 5979,
+            "last": "2026-11-25"
           },
           "BAA10Y": {
             "ok": true,
@@ -234,8 +234,8 @@
           "DFF": {
             "ok": true,
             "short": "fedfunds",
-            "rows": 26445,
-            "last": "2026-11-24"
+            "rows": 26447,
+            "last": "2026-11-26"
           },
           "RRPONTSYD": {
             "ok": true,
@@ -263,7 +263,7 @@
             "dealer_positions_long_all"
           ]
         },
-        "panel": "            resid_ols  beta_XLU  ...  flow_proxy_flag phase_label\n2025-02-28        NaN       NaN  ...                0     unknown\n2025-03-07   0.001531  1.225331  ...                0     unknown\n2025-03-14   0.074711  1.100875  ...                0     unknown\n2025-03-21   0.026894  1.120368  ...                0     unknown\n2025-03-28  -0.029455  1.123168  ...                0     unknown\n...               ...       ...  ...              ...         ...\n2026-10-30   0.066541  0.760194  ...                0     unknown\n2026-11-06  -0.022601  0.604019  ...                0     unknown\n2026-11-13   0.007452  0.624252  ...                0     unknown\n2026-11-20   0.055248  0.515274  ...                0     unknown\n2026-11-27  -0.050354  0.411150  ...                0     unknown\n\n[92 rows x 8 columns]",
+        "panel": "            resid_ols  beta_XLU  ...  flow_proxy_flag phase_label\n2025-02-28        NaN       NaN  ...                0     unknown\n2025-03-07   0.001531  1.225334  ...                0     unknown\n2025-03-14   0.074711  1.100879  ...                0     unknown\n2025-03-21   0.026894  1.120373  ...                0     unknown\n2025-03-28  -0.029455  1.123169  ...                0     unknown\n...               ...       ...  ...              ...         ...\n2026-10-30   0.066541  0.760194  ...                0     unknown\n2026-11-06  -0.022601  0.604019  ...                0     unknown\n2026-11-13   0.007452  0.624252  ...                0     unknown\n2026-11-20   0.055248  0.515274  ...                0     unknown\n2026-11-27  -0.050354  0.411150  ...                0     unknown\n\n[92 rows x 8 columns]",
         "force4_fetched": false
       }
     },
@@ -272,7 +272,7 @@
       "ok": true,
       "result": {
         "rc": 0,
-        "tail": "s): {'ok': True, 'short': 'fedfunds', 'rows': 26445, 'last': '2026-11-24'}\n[fred] RRPONTSYD (rrp): {'ok': True, 'short': 'rrp', 'rows': 3376, 'last': '2026-11-27'}\nwired_cache=15 refused=10 unwired/missing=5\nveto_ids=['hy_oas', 'nfci']\nwrote /home/runner/work/force-trading-system/force-trading-system/data/meta/leading_observables.json\nCANNOT_PROMOTE. Clocks veto; they do not time r_t. Capital $0.\n"
+        "tail": "s): {'ok': True, 'short': 'fedfunds', 'rows': 26447, 'last': '2026-11-26'}\n[fred] RRPONTSYD (rrp): {'ok': True, 'short': 'rrp', 'rows': 3376, 'last': '2026-11-27'}\nwired_cache=15 refused=10 unwired/missing=5\nveto_ids=['hy_oas', 'nfci']\nwrote /home/runner/work/force-trading-system/force-trading-system/data/meta/leading_observables.json\nCANNOT_PROMOTE. Clocks veto; they do not time r_t. Capital $0.\n"
       }
     },
     {
@@ -319,7 +319,7 @@
       "step": "fs0001_vault",
       "ok": true,
       "result": {
-        "as_of": "2026-11-27T19:52:00Z",
+        "as_of": "2026-11-28T18:44:22Z",
         "force_id": "FS-0001",
         "role": "historical_evidence_vault",
         "t5_ready": false,

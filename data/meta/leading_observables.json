@@ -44,21 +44,21 @@
     },
     {
       "id": "dfii10",
-      "z": 1.6852,
-      "opposition": 1.6852,
+      "z": 1.4997,
+      "opposition": 1.4997,
       "veto_flag": false,
-      "last_date": "2026-11-24",
-      "n": 5978,
+      "last_date": "2026-11-25",
+      "n": 5979,
       "status": "wired",
       "note": "10y TIPS. Sharp drop can veto a passing residual. Force-3 slot."
     },
     {
       "id": "t10y2y",
-      "z": -1.838,
+      "z": -1.7429,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-11-25",
-      "n": 12618,
+      "last_date": "2026-11-27",
+      "n": 12619,
       "status": "wired",
       "note": "Curve is L2 state. Not an auto-veto. Sign is hypothesis-specific."
     },
@@ -274,11 +274,11 @@
     },
     {
       "id": "fedfunds",
-      "z": 1.6232,
+      "z": 1.5915,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-11-24",
-      "n": 26445,
+      "last_date": "2026-11-26",
+      "n": 26447,
       "status": "wired",
       "note": "EFFR. Pair with SOFR for plumbing spread."
     },
@@ -330,14 +330,14 @@
     "T10Y2Y": {
       "ok": true,
       "short": "t10y2y",
-      "rows": 12618,
-      "last": "2026-11-25"
+      "rows": 12619,
+      "last": "2026-11-27"
     },
     "DFII10": {
       "ok": true,
       "short": "dfii10",
-      "rows": 5978,
-      "last": "2026-11-24"
+      "rows": 5979,
+      "last": "2026-11-25"
     },
     "BAA10Y": {
       "ok": true,
@@ -408,8 +408,8 @@
     "DFF": {
       "ok": true,
       "short": "fedfunds",
-      "rows": 26445,
-      "last": "2026-11-24"
+      "rows": 26447,
+      "last": "2026-11-26"
     },
     "RRPONTSYD": {
       "ok": true,
