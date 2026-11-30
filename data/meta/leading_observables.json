@@ -14,11 +14,11 @@
   "readings": [
     {
       "id": "hy_oas",
-      "z": 3.3945,
-      "opposition": -3.3945,
+      "z": 2.9704,
+      "opposition": -2.9704,
       "veto_flag": true,
-      "last_date": "2026-11-26",
-      "n": 786,
+      "last_date": "2026-11-27",
+      "n": 784,
       "status": "wired",
       "note": "ICE BofA HY OAS. High = credit stress. Already L2 extra-neutralize."
     },
@@ -34,31 +34,31 @@
     },
     {
       "id": "baa10y",
-      "z": -0.1577,
-      "opposition": 0.1577,
+      "z": -0.5999,
+      "opposition": 0.5999,
       "veto_flag": false,
-      "last_date": "2026-11-24",
-      "n": 10224,
+      "last_date": "2026-11-27",
+      "n": 10226,
       "status": "wired",
       "note": "Moody's Baa minus 10y. Already L2."
     },
     {
       "id": "dfii10",
-      "z": 1.4997,
-      "opposition": 1.4997,
+      "z": 1.6553,
+      "opposition": 1.6553,
       "veto_flag": false,
-      "last_date": "2026-11-25",
-      "n": 5979,
+      "last_date": "2026-11-27",
+      "n": 5980,
       "status": "wired",
       "note": "10y TIPS. Sharp drop can veto a passing residual. Force-3 slot."
     },
     {
       "id": "t10y2y",
-      "z": -1.7429,
+      "z": -2.1688,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-11-27",
-      "n": 12619,
+      "last_date": "2026-11-30",
+      "n": 12620,
       "status": "wired",
       "note": "Curve is L2 state. Not an auto-veto. Sign is hypothesis-specific."
     },
@@ -264,31 +264,31 @@
     },
     {
       "id": "sofr",
-      "z": 1.8964,
+      "z": 2.1239,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-11-25",
-      "n": 2160,
+      "last_date": "2026-11-27",
+      "n": 2161,
       "status": "wired",
       "note": "SOFR level is not a Force. Spread vs EFFR is the friction."
     },
     {
       "id": "fedfunds",
-      "z": 1.5915,
+      "z": 1.5761,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-11-26",
-      "n": 26447,
+      "last_date": "2026-11-27",
+      "n": 26448,
       "status": "wired",
       "note": "EFFR. Pair with SOFR for plumbing spread."
     },
     {
       "id": "rrp",
-      "z": -0.3264,
+      "z": -0.3402,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-11-27",
-      "n": 3376,
+      "last_date": "2026-11-30",
+      "n": 3377,
       "status": "wired",
       "note": "Overnight RRP. Sign is regime-dependent. Diagnostic."
     },
@@ -318,38 +318,38 @@
     "VIXCLS": {
       "ok": true,
       "short": "vix_cls",
-      "rows": 9326,
-      "last": "2026-11-26"
+      "rows": 9327,
+      "last": "2026-11-27"
     },
     "VXVCLS": {
       "ok": true,
       "short": "vxv_cls",
-      "rows": 4775,
-      "last": "2026-11-25"
+      "rows": 4776,
+      "last": "2026-11-27"
     },
     "T10Y2Y": {
       "ok": true,
       "short": "t10y2y",
-      "rows": 12619,
-      "last": "2026-11-27"
+      "rows": 12620,
+      "last": "2026-11-30"
     },
     "DFII10": {
       "ok": true,
       "short": "dfii10",
-      "rows": 5979,
-      "last": "2026-11-25"
+      "rows": 5980,
+      "last": "2026-11-27"
     },
     "BAA10Y": {
       "ok": true,
       "short": "baa10y",
-      "rows": 10224,
-      "last": "2026-11-24"
+      "rows": 10226,
+      "last": "2026-11-27"
     },
     "BAMLH0A0HYM2": {
       "ok": true,
       "short": "hy_oas",
-      "rows": 786,
-      "last": "2026-11-26"
+      "rows": 784,
+      "last": "2026-11-27"
     },
     "NFCI": {
       "ok": true,
@@ -402,20 +402,20 @@
     "SOFR": {
       "ok": true,
       "short": "sofr",
-      "rows": 2160,
-      "last": "2026-11-25"
+      "rows": 2161,
+      "last": "2026-11-27"
     },
     "DFF": {
       "ok": true,
       "short": "fedfunds",
-      "rows": 26447,
-      "last": "2026-11-26"
+      "rows": 26448,
+      "last": "2026-11-27"
     },
     "RRPONTSYD": {
       "ok": true,
       "short": "rrp",
-      "rows": 3376,
-      "last": "2026-11-27"
+      "rows": 3377,
+      "last": "2026-11-30"
     }
   }
 }
