@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-03T13:11:35Z",
+  "as_of": "2026-12-04T19:40:19Z",
   "protocol_id": "FORCE_PROTOCOL_v1.0",
   "cannot_promote": true,
   "promotion": "NOT_PERMITTED",
@@ -15,103 +15,103 @@
         "prices": {
           "VST": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-02"
+            "rows": 502,
+            "last": "2026-12-04"
           },
           "ETN": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-02"
+            "rows": 502,
+            "last": "2026-12-04"
           },
           "PWR": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-02"
+            "rows": 502,
+            "last": "2026-12-04"
           },
           "CEG": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-02"
+            "rows": 502,
+            "last": "2026-12-04"
           },
           "XLU": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-02"
+            "rows": 502,
+            "last": "2026-12-04"
           },
           "QQQ": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-02"
+            "rows": 502,
+            "last": "2026-12-04"
           },
           "XLE": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-02"
+            "rows": 502,
+            "last": "2026-12-04"
           },
           "SPY": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-02"
+            "rows": 502,
+            "last": "2026-12-04"
           },
           "VOO": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-02"
+            "rows": 502,
+            "last": "2026-12-04"
           },
           "MAGS": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-02"
+            "rows": 502,
+            "last": "2026-12-04"
           },
           "SMH": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-02"
+            "rows": 502,
+            "last": "2026-12-04"
           },
           "SPMO": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-02"
+            "rows": 502,
+            "last": "2026-12-04"
           },
           "DRAM": {
             "ok": true,
-            "rows": 169,
-            "last": "2026-12-02"
+            "rows": 171,
+            "last": "2026-12-04"
           },
           "IHF": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-02"
+            "rows": 502,
+            "last": "2026-12-04"
           },
           "IHI": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-02"
+            "rows": 502,
+            "last": "2026-12-04"
           },
           "XHS": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-02"
+            "rows": 502,
+            "last": "2026-12-04"
           },
           "XLV": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-02"
+            "rows": 502,
+            "last": "2026-12-04"
           },
           "XBI": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-02"
+            "rows": 502,
+            "last": "2026-12-04"
           },
           "IBB": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-02"
+            "rows": 502,
+            "last": "2026-12-04"
           },
           "TLT": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-02"
+            "rows": 502,
+            "last": "2026-12-04"
           }
         },
         "macro": {
@@ -124,14 +124,14 @@
           "DGS10": {
             "ok": true,
             "short": "us_10y",
-            "rows": 16213,
-            "last": "2026-12-01"
+            "rows": 16214,
+            "last": "2026-12-02"
           },
           "DGS2": {
             "ok": true,
             "short": "us_2y",
-            "rows": 12621,
-            "last": "2026-12-01"
+            "rows": 12622,
+            "last": "2026-12-02"
           },
           "FYONET": {
             "ok": true,
@@ -144,38 +144,38 @@
           "VIXCLS": {
             "ok": true,
             "short": "vix_cls",
-            "rows": 9329,
-            "last": "2026-12-01"
+            "rows": 9331,
+            "last": "2026-12-03"
           },
           "VXVCLS": {
             "ok": true,
             "short": "vxv_cls",
-            "rows": 4778,
-            "last": "2026-12-01"
+            "rows": 4780,
+            "last": "2026-12-03"
           },
           "T10Y2Y": {
             "ok": true,
             "short": "t10y2y",
-            "rows": 12622,
-            "last": "2026-12-02"
+            "rows": 12623,
+            "last": "2026-12-03"
           },
           "DFII10": {
             "ok": true,
             "short": "dfii10",
-            "rows": 5982,
-            "last": "2026-12-01"
+            "rows": 5983,
+            "last": "2026-12-02"
           },
           "BAA10Y": {
             "ok": true,
             "short": "baa10y",
-            "rows": 10228,
-            "last": "2026-12-01"
+            "rows": 10229,
+            "last": "2026-12-02"
           },
           "BAMLH0A0HYM2": {
             "ok": true,
             "short": "hy_oas",
-            "rows": 785,
-            "last": "2026-12-01"
+            "rows": 786,
+            "last": "2026-12-03"
           },
           "NFCI": {
             "ok": true,
@@ -204,20 +204,20 @@
           "AWHMAN": {
             "ok": true,
             "short": "manufacturing_hours",
-            "rows": 1054,
-            "last": "2026-10-01"
+            "rows": 1055,
+            "last": "2026-11-01"
           },
           "TEMPHELPS": {
             "ok": true,
             "short": "temp_help",
-            "rows": 442,
-            "last": "2026-10-01"
+            "rows": 443,
+            "last": "2026-11-01"
           },
           "ICSA": {
             "ok": true,
             "short": "initial_claims",
-            "rows": 3125,
-            "last": "2026-11-21"
+            "rows": 3126,
+            "last": "2026-11-28"
           },
           "DRTSCILM": {
             "ok": true,
@@ -228,20 +228,20 @@
           "SOFR": {
             "ok": true,
             "short": "sofr",
-            "rows": 2164,
-            "last": "2026-12-02"
+            "rows": 2165,
+            "last": "2026-12-03"
           },
           "DFF": {
             "ok": true,
             "short": "fedfunds",
-            "rows": 26452,
-            "last": "2026-12-01"
+            "rows": 26453,
+            "last": "2026-12-02"
           },
           "RRPONTSYD": {
             "ok": true,
             "short": "rrp",
-            "rows": 3379,
-            "last": "2026-12-02"
+            "rows": 3381,
+            "last": "2026-12-04"
           }
         },
         "cot": {
@@ -263,7 +263,7 @@
             "dealer_positions_long_all"
           ]
         },
-        "panel": "            resid_ols  beta_XLU  ...  flow_proxy_flag phase_label\n2025-03-07  -0.007685  1.225335  ...                0     unknown\n2025-03-14   0.074711  1.100884  ...                0     unknown\n2025-03-21   0.026894  1.120376  ...                0     unknown\n2025-03-28  -0.029455  1.123174  ...                0     unknown\n2025-04-04   0.096552  1.127016  ...                0     unknown\n...               ...       ...  ...              ...         ...\n2026-11-06  -0.022601  0.604019  ...                0     unknown\n2026-11-13   0.007452  0.624252  ...                0     unknown\n2026-11-20   0.055248  0.515274  ...                0     unknown\n2026-11-27  -0.050354  0.411150  ...                0     unknown\n2026-12-04   0.074287  0.440246  ...                0     unknown\n\n[92 rows x 8 columns]",
+        "panel": "            resid_ols  beta_XLU  ...  flow_proxy_flag phase_label\n2025-03-07  -0.012315  1.225331  ...                0     unknown\n2025-03-14   0.074711  1.100875  ...                0     unknown\n2025-03-21   0.026894  1.120367  ...                0     unknown\n2025-03-28  -0.029455  1.123165  ...                0     unknown\n2025-04-04   0.096552  1.127007  ...                0     unknown\n...               ...       ...  ...              ...         ...\n2026-11-06  -0.022601  0.604019  ...                0     unknown\n2026-11-13   0.007452  0.624252  ...                0     unknown\n2026-11-20   0.055248  0.515274  ...                0     unknown\n2026-11-27  -0.050354  0.411150  ...                0     unknown\n2026-12-04   0.063878  0.456274  ...                0     unknown\n\n[92 rows x 8 columns]",
         "force4_fetched": false
       }
     },
@@ -272,7 +272,7 @@
       "ok": true,
       "result": {
         "rc": 0,
-        "tail": "s): {'ok': True, 'short': 'fedfunds', 'rows': 26452, 'last': '2026-12-01'}\n[fred] RRPONTSYD (rrp): {'ok': True, 'short': 'rrp', 'rows': 3379, 'last': '2026-12-02'}\nwired_cache=15 refused=10 unwired/missing=5\nveto_ids=['hy_oas', 'nfci']\nwrote /home/runner/work/force-trading-system/force-trading-system/data/meta/leading_observables.json\nCANNOT_PROMOTE. Clocks veto; they do not time r_t. Capital $0.\n"
+        "tail": "s): {'ok': True, 'short': 'fedfunds', 'rows': 26453, 'last': '2026-12-02'}\n[fred] RRPONTSYD (rrp): {'ok': True, 'short': 'rrp', 'rows': 3381, 'last': '2026-12-04'}\nwired_cache=15 refused=10 unwired/missing=5\nveto_ids=['hy_oas', 'nfci']\nwrote /home/runner/work/force-trading-system/force-trading-system/data/meta/leading_observables.json\nCANNOT_PROMOTE. Clocks veto; they do not time r_t. Capital $0.\n"
       }
     },
     {
@@ -319,7 +319,7 @@
       "step": "fs0001_vault",
       "ok": true,
       "result": {
-        "as_of": "2026-12-03T13:11:35Z",
+        "as_of": "2026-12-04T19:40:18Z",
         "force_id": "FS-0001",
         "role": "historical_evidence_vault",
         "t5_ready": false,
