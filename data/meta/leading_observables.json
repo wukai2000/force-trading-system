@@ -34,31 +34,31 @@
     },
     {
       "id": "baa10y",
-      "z": -0.6745,
-      "opposition": 0.6745,
+      "z": -0.9443,
+      "opposition": 0.9443,
       "veto_flag": false,
-      "last_date": "2026-12-02",
-      "n": 10229,
+      "last_date": "2026-12-03",
+      "n": 10230,
       "status": "wired",
       "note": "Moody's Baa minus 10y. Already L2."
     },
     {
       "id": "dfii10",
-      "z": 1.9399,
-      "opposition": 1.9399,
+      "z": 2.0281,
+      "opposition": 2.0281,
       "veto_flag": false,
-      "last_date": "2026-12-02",
-      "n": 5983,
+      "last_date": "2026-12-03",
+      "n": 5984,
       "status": "wired",
       "note": "10y TIPS. Sharp drop can veto a passing residual. Force-3 slot."
     },
     {
       "id": "t10y2y",
-      "z": -1.8741,
+      "z": -1.853,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-12-03",
-      "n": 12623,
+      "last_date": "2026-12-04",
+      "n": 12624,
       "status": "wired",
       "note": "Curve is L2 state. Not an auto-veto. Sign is hypothesis-specific."
     },
@@ -274,11 +274,11 @@
     },
     {
       "id": "fedfunds",
-      "z": 1.5861,
+      "z": 1.5707,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-12-02",
-      "n": 26453,
+      "last_date": "2026-12-03",
+      "n": 26454,
       "status": "wired",
       "note": "EFFR. Pair with SOFR for plumbing spread."
     },
@@ -330,20 +330,20 @@
     "T10Y2Y": {
       "ok": true,
       "short": "t10y2y",
-      "rows": 12623,
-      "last": "2026-12-03"
+      "rows": 12624,
+      "last": "2026-12-04"
     },
     "DFII10": {
       "ok": true,
       "short": "dfii10",
-      "rows": 5983,
-      "last": "2026-12-02"
+      "rows": 5984,
+      "last": "2026-12-03"
     },
     "BAA10Y": {
       "ok": true,
       "short": "baa10y",
-      "rows": 10229,
-      "last": "2026-12-02"
+      "rows": 10230,
+      "last": "2026-12-03"
     },
     "BAMLH0A0HYM2": {
       "ok": true,
@@ -408,8 +408,8 @@
     "DFF": {
       "ok": true,
       "short": "fedfunds",
-      "rows": 26453,
-      "last": "2026-12-02"
+      "rows": 26454,
+      "last": "2026-12-03"
     },
     "RRPONTSYD": {
       "ok": true,
