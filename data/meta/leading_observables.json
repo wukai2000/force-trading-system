@@ -14,10 +14,10 @@
   "readings": [
     {
       "id": "hy_oas",
-      "z": 2.5367,
-      "opposition": -2.5367,
+      "z": 2.8688,
+      "opposition": -2.8688,
       "veto_flag": true,
-      "last_date": "2026-12-09",
+      "last_date": "2026-12-10",
       "n": 786,
       "status": "wired",
       "note": "ICE BofA HY OAS. High = credit stress. Already L2 extra-neutralize."
@@ -34,31 +34,31 @@
     },
     {
       "id": "baa10y",
-      "z": -0.4567,
-      "opposition": 0.4567,
+      "z": -0.5448,
+      "opposition": 0.5448,
       "veto_flag": false,
-      "last_date": "2026-12-09",
-      "n": 10234,
+      "last_date": "2026-12-10",
+      "n": 10235,
       "status": "wired",
       "note": "Moody's Baa minus 10y. Already L2."
     },
     {
       "id": "dfii10",
-      "z": 1.5652,
-      "opposition": 1.5652,
+      "z": 1.5233,
+      "opposition": 1.5233,
       "veto_flag": false,
-      "last_date": "2026-12-09",
-      "n": 5988,
+      "last_date": "2026-12-10",
+      "n": 5989,
       "status": "wired",
       "note": "10y TIPS. Sharp drop can veto a passing residual. Force-3 slot."
     },
     {
       "id": "t10y2y",
-      "z": -2.247,
+      "z": -2.2843,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-12-10",
-      "n": 12628,
+      "last_date": "2026-12-11",
+      "n": 12629,
       "status": "wired",
       "note": "Curve is L2 state. Not an auto-veto. Sign is hypothesis-specific."
     },
@@ -264,31 +264,31 @@
     },
     {
       "id": "sofr",
-      "z": 1.6571,
+      "z": 3.5369,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-12-09",
-      "n": 2169,
+      "last_date": "2026-12-10",
+      "n": 2170,
       "status": "wired",
       "note": "SOFR level is not a Force. Spread vs EFFR is the friction."
     },
     {
       "id": "fedfunds",
-      "z": 1.4841,
+      "z": 3.4878,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-12-09",
-      "n": 26460,
+      "last_date": "2026-12-10",
+      "n": 26461,
       "status": "wired",
       "note": "EFFR. Pair with SOFR for plumbing spread."
     },
     {
       "id": "rrp",
-      "z": -0.0121,
+      "z": -0.3112,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-12-10",
-      "n": 3385,
+      "last_date": "2026-12-11",
+      "n": 3386,
       "status": "wired",
       "note": "Overnight RRP. Sign is regime-dependent. Diagnostic."
     },
@@ -318,38 +318,38 @@
     "VIXCLS": {
       "ok": true,
       "short": "vix_cls",
-      "rows": 9335,
-      "last": "2026-12-09"
+      "rows": 9336,
+      "last": "2026-12-10"
     },
     "VXVCLS": {
       "ok": true,
       "short": "vxv_cls",
-      "rows": 4784,
-      "last": "2026-12-09"
+      "rows": 4785,
+      "last": "2026-12-10"
     },
     "T10Y2Y": {
       "ok": true,
       "short": "t10y2y",
-      "rows": 12628,
-      "last": "2026-12-10"
+      "rows": 12629,
+      "last": "2026-12-11"
     },
     "DFII10": {
       "ok": true,
       "short": "dfii10",
-      "rows": 5988,
-      "last": "2026-12-09"
+      "rows": 5989,
+      "last": "2026-12-10"
     },
     "BAA10Y": {
       "ok": true,
       "short": "baa10y",
-      "rows": 10234,
-      "last": "2026-12-09"
+      "rows": 10235,
+      "last": "2026-12-10"
     },
     "BAMLH0A0HYM2": {
       "ok": true,
       "short": "hy_oas",
       "rows": 786,
-      "last": "2026-12-09"
+      "last": "2026-12-10"
     },
     "NFCI": {
       "ok": true,
@@ -402,20 +402,20 @@
     "SOFR": {
       "ok": true,
       "short": "sofr",
-      "rows": 2169,
-      "last": "2026-12-09"
+      "rows": 2170,
+      "last": "2026-12-10"
     },
     "DFF": {
       "ok": true,
       "short": "fedfunds",
-      "rows": 26460,
-      "last": "2026-12-09"
+      "rows": 26461,
+      "last": "2026-12-10"
     },
     "RRPONTSYD": {
       "ok": true,
       "short": "rrp",
-      "rows": 3385,
-      "last": "2026-12-10"
+      "rows": 3386,
+      "last": "2026-12-11"
     }
   }
 }

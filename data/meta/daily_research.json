@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11T04:21:42Z",
+  "as_of": "2026-12-12T04:06:42Z",
   "protocol_id": "FORCE_PROTOCOL_v1.0",
   "cannot_promote": true,
   "promotion": "NOT_PERMITTED",
@@ -16,102 +16,102 @@
           "VST": {
             "ok": true,
             "rows": 501,
-            "last": "2026-12-10"
+            "last": "2026-12-11"
           },
           "ETN": {
             "ok": true,
             "rows": 501,
-            "last": "2026-12-10"
+            "last": "2026-12-11"
           },
           "PWR": {
             "ok": true,
             "rows": 501,
-            "last": "2026-12-10"
+            "last": "2026-12-11"
           },
           "CEG": {
             "ok": true,
             "rows": 501,
-            "last": "2026-12-10"
+            "last": "2026-12-11"
           },
           "XLU": {
             "ok": true,
             "rows": 501,
-            "last": "2026-12-10"
+            "last": "2026-12-11"
           },
           "QQQ": {
             "ok": true,
             "rows": 501,
-            "last": "2026-12-10"
+            "last": "2026-12-11"
           },
           "XLE": {
             "ok": true,
             "rows": 501,
-            "last": "2026-12-10"
+            "last": "2026-12-11"
           },
           "SPY": {
             "ok": true,
             "rows": 501,
-            "last": "2026-12-10"
+            "last": "2026-12-11"
           },
           "VOO": {
             "ok": true,
             "rows": 501,
-            "last": "2026-12-10"
+            "last": "2026-12-11"
           },
           "MAGS": {
             "ok": true,
             "rows": 501,
-            "last": "2026-12-10"
+            "last": "2026-12-11"
           },
           "SMH": {
             "ok": true,
             "rows": 501,
-            "last": "2026-12-10"
+            "last": "2026-12-11"
           },
           "SPMO": {
             "ok": true,
             "rows": 501,
-            "last": "2026-12-10"
+            "last": "2026-12-11"
           },
           "DRAM": {
             "ok": true,
-            "rows": 175,
-            "last": "2026-12-10"
+            "rows": 176,
+            "last": "2026-12-11"
           },
           "IHF": {
             "ok": true,
             "rows": 501,
-            "last": "2026-12-10"
+            "last": "2026-12-11"
           },
           "IHI": {
             "ok": true,
             "rows": 501,
-            "last": "2026-12-10"
+            "last": "2026-12-11"
           },
           "XHS": {
             "ok": true,
             "rows": 501,
-            "last": "2026-12-10"
+            "last": "2026-12-11"
           },
           "XLV": {
             "ok": true,
             "rows": 501,
-            "last": "2026-12-10"
+            "last": "2026-12-11"
           },
           "XBI": {
             "ok": true,
             "rows": 501,
-            "last": "2026-12-10"
+            "last": "2026-12-11"
           },
           "IBB": {
             "ok": true,
             "rows": 501,
-            "last": "2026-12-10"
+            "last": "2026-12-11"
           },
           "TLT": {
             "ok": true,
             "rows": 501,
-            "last": "2026-12-10"
+            "last": "2026-12-11"
           }
         },
         "macro": {
@@ -124,14 +124,14 @@
           "DGS10": {
             "ok": true,
             "short": "us_10y",
-            "rows": 16219,
-            "last": "2026-12-09"
+            "rows": 16220,
+            "last": "2026-12-10"
           },
           "DGS2": {
             "ok": true,
             "short": "us_2y",
-            "rows": 12627,
-            "last": "2026-12-09"
+            "rows": 12628,
+            "last": "2026-12-10"
           },
           "FYONET": {
             "ok": true,
@@ -144,38 +144,38 @@
           "VIXCLS": {
             "ok": true,
             "short": "vix_cls",
-            "rows": 9335,
-            "last": "2026-12-09"
+            "rows": 9336,
+            "last": "2026-12-10"
           },
           "VXVCLS": {
             "ok": true,
             "short": "vxv_cls",
-            "rows": 4784,
-            "last": "2026-12-09"
+            "rows": 4785,
+            "last": "2026-12-10"
           },
           "T10Y2Y": {
             "ok": true,
             "short": "t10y2y",
-            "rows": 12628,
-            "last": "2026-12-10"
+            "rows": 12629,
+            "last": "2026-12-11"
           },
           "DFII10": {
             "ok": true,
             "short": "dfii10",
-            "rows": 5988,
-            "last": "2026-12-09"
+            "rows": 5989,
+            "last": "2026-12-10"
           },
           "BAA10Y": {
             "ok": true,
             "short": "baa10y",
-            "rows": 10234,
-            "last": "2026-12-09"
+            "rows": 10235,
+            "last": "2026-12-10"
           },
           "BAMLH0A0HYM2": {
             "ok": true,
             "short": "hy_oas",
             "rows": 786,
-            "last": "2026-12-09"
+            "last": "2026-12-10"
           },
           "NFCI": {
             "ok": true,
@@ -228,26 +228,26 @@
           "SOFR": {
             "ok": true,
             "short": "sofr",
-            "rows": 2169,
-            "last": "2026-12-09"
+            "rows": 2170,
+            "last": "2026-12-10"
           },
           "DFF": {
             "ok": true,
             "short": "fedfunds",
-            "rows": 26460,
-            "last": "2026-12-09"
+            "rows": 26461,
+            "last": "2026-12-10"
           },
           "RRPONTSYD": {
             "ok": true,
             "short": "rrp",
-            "rows": 3385,
-            "last": "2026-12-10"
+            "rows": 3386,
+            "last": "2026-12-11"
           }
         },
         "cot": {
           "ok": true,
           "rows": 5000,
-          "last": "2026-12-01",
+          "last": "2026-12-08",
           "cols": [
             "id",
             "market_and_exchange_names",
@@ -263,7 +263,7 @@
             "dealer_positions_long_all"
           ]
         },
-        "panel": "            resid_ols  beta_XLU  ...  flow_proxy_flag phase_label\n2025-03-14  -0.007720  1.100882  ...                0     unknown\n2025-03-21   0.026894  1.120377  ...                0     unknown\n2025-03-28  -0.029455  1.123174  ...                0     unknown\n2025-04-04   0.096552  1.127012  ...                0     unknown\n2025-04-11  -0.005399  0.609733  ...                0     unknown\n...               ...       ...  ...              ...         ...\n2026-11-13   0.007452  0.624252  ...                0     unknown\n2026-11-20   0.055248  0.515274  ...                0     unknown\n2026-11-27  -0.050354  0.411150  ...                0     unknown\n2026-12-04   0.063868  0.456274  ...                0     unknown\n2026-12-11   0.013660  0.395410  ...                0     unknown\n\n[92 rows x 8 columns]",
+        "panel": "            resid_ols  beta_XLU  ...  flow_proxy_flag phase_label\n2025-03-14  -0.012378  1.100883  ...                0     unknown\n2025-03-21   0.026894  1.120375  ...                0     unknown\n2025-03-28  -0.029455  1.123172  ...                0     unknown\n2025-04-04   0.096551  1.127011  ...                0     unknown\n2025-04-11  -0.005399  0.609734  ...                0     unknown\n...               ...       ...  ...              ...         ...\n2026-11-13   0.007452  0.624252  ...                0     unknown\n2026-11-20   0.055248  0.515274  ...                0     unknown\n2026-11-27  -0.050354  0.411150  ...                0     unknown\n2026-12-04   0.063868  0.456274  ...                0     unknown\n2026-12-11  -0.008760  0.407726  ...                0     unknown\n\n[92 rows x 8 columns]",
         "force4_fetched": false
       }
     },
@@ -272,7 +272,7 @@
       "ok": true,
       "result": {
         "rc": 0,
-        "tail": "s): {'ok': True, 'short': 'fedfunds', 'rows': 26460, 'last': '2026-12-09'}\n[fred] RRPONTSYD (rrp): {'ok': True, 'short': 'rrp', 'rows': 3385, 'last': '2026-12-10'}\nwired_cache=15 refused=10 unwired/missing=5\nveto_ids=['hy_oas', 'nfci']\nwrote /home/runner/work/force-trading-system/force-trading-system/data/meta/leading_observables.json\nCANNOT_PROMOTE. Clocks veto; they do not time r_t. Capital $0.\n"
+        "tail": "s): {'ok': True, 'short': 'fedfunds', 'rows': 26461, 'last': '2026-12-10'}\n[fred] RRPONTSYD (rrp): {'ok': True, 'short': 'rrp', 'rows': 3386, 'last': '2026-12-11'}\nwired_cache=15 refused=10 unwired/missing=5\nveto_ids=['hy_oas', 'nfci']\nwrote /home/runner/work/force-trading-system/force-trading-system/data/meta/leading_observables.json\nCANNOT_PROMOTE. Clocks veto; they do not time r_t. Capital $0.\n"
       }
     },
     {
@@ -319,7 +319,7 @@
       "step": "fs0001_vault",
       "ok": true,
       "result": {
-        "as_of": "2026-12-11T04:21:42Z",
+        "as_of": "2026-12-12T04:06:41Z",
         "force_id": "FS-0001",
         "role": "historical_evidence_vault",
         "t5_ready": false,
