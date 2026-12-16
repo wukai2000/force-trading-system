@@ -14,21 +14,21 @@
   "readings": [
     {
       "id": "hy_oas",
-      "z": 3.0457,
-      "opposition": -3.0457,
+      "z": 3.1698,
+      "opposition": -3.1698,
       "veto_flag": true,
-      "last_date": "2026-12-14",
-      "n": 784,
+      "last_date": "2026-12-15",
+      "n": 785,
       "status": "wired",
       "note": "ICE BofA HY OAS. High = credit stress. Already L2 extra-neutralize."
     },
     {
       "id": "nfci",
-      "z": 2.1659,
-      "opposition": -2.1659,
+      "z": 1.7901,
+      "opposition": -1.7901,
       "veto_flag": true,
-      "last_date": "2026-12-04",
-      "n": 2918,
+      "last_date": "2026-12-11",
+      "n": 2919,
       "status": "wired",
       "note": "Chicago Fed NFCI. High = tighter financial conditions. Already L2."
     },
@@ -94,11 +94,11 @@
     },
     {
       "id": "industrial_electric",
-      "z": -0.7695,
+      "z": -0.6178,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-10-01",
-      "n": 1054,
+      "last_date": "2026-11-01",
+      "n": 1055,
       "status": "wired",
       "note": "IP electric and gas utilities. More coincident than leading."
     },
@@ -264,11 +264,11 @@
     },
     {
       "id": "sofr",
-      "z": 3.3373,
+      "z": 3.7034,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-12-14",
-      "n": 2172,
+      "last_date": "2026-12-15",
+      "n": 2173,
       "status": "wired",
       "note": "SOFR level is not a Force. Spread vs EFFR is the friction."
     },
@@ -284,11 +284,11 @@
     },
     {
       "id": "rrp",
-      "z": -0.313,
+      "z": 0.9417,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-12-15",
-      "n": 3388,
+      "last_date": "2026-12-16",
+      "n": 3389,
       "status": "wired",
       "note": "Overnight RRP. Sign is regime-dependent. Diagnostic."
     },
@@ -318,14 +318,14 @@
     "VIXCLS": {
       "ok": true,
       "short": "vix_cls",
-      "rows": 9338,
-      "last": "2026-12-14"
+      "rows": 9339,
+      "last": "2026-12-15"
     },
     "VXVCLS": {
       "ok": true,
       "short": "vxv_cls",
-      "rows": 4787,
-      "last": "2026-12-14"
+      "rows": 4788,
+      "last": "2026-12-15"
     },
     "T10Y2Y": {
       "ok": true,
@@ -348,14 +348,14 @@
     "BAMLH0A0HYM2": {
       "ok": true,
       "short": "hy_oas",
-      "rows": 784,
-      "last": "2026-12-14"
+      "rows": 785,
+      "last": "2026-12-15"
     },
     "NFCI": {
       "ok": true,
       "short": "nfci",
-      "rows": 2918,
-      "last": "2026-12-04"
+      "rows": 2919,
+      "last": "2026-12-11"
     },
     "FRGSHPUSM649NCIS": {
       "ok": true,
@@ -372,8 +372,8 @@
     "IPG2211A2N": {
       "ok": true,
       "short": "industrial_electric",
-      "rows": 1054,
-      "last": "2026-10-01"
+      "rows": 1055,
+      "last": "2026-11-01"
     },
     "AWHMAN": {
       "ok": true,
@@ -402,8 +402,8 @@
     "SOFR": {
       "ok": true,
       "short": "sofr",
-      "rows": 2172,
-      "last": "2026-12-14"
+      "rows": 2173,
+      "last": "2026-12-15"
     },
     "DFF": {
       "ok": true,
@@ -414,8 +414,8 @@
     "RRPONTSYD": {
       "ok": true,
       "short": "rrp",
-      "rows": 3388,
-      "last": "2026-12-15"
+      "rows": 3389,
+      "last": "2026-12-16"
     }
   }
 }
