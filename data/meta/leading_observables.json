@@ -4,11 +4,12 @@
   "force4": "wait",
   "refuse_timing_overlay": true,
   "n_observables": 30,
-  "n_wired_cache": 5,
+  "n_wired_cache": 4,
   "n_refused": 10,
-  "n_unwired": 15,
+  "n_unwired": 16,
   "veto_ids": [
-    "hy_oas"
+    "hy_oas",
+    "nfci"
   ],
   "readings": [
     {
@@ -23,13 +24,13 @@
     },
     {
       "id": "nfci",
-      "z": null,
-      "opposition": null,
-      "veto_flag": false,
-      "last_date": null,
-      "n": 0,
-      "status": "cache_missing",
-      "note": "FRED cache missing; ClockBus returns None (no veto, no promote)"
+      "z": 1.7901,
+      "opposition": -1.7901,
+      "veto_flag": true,
+      "last_date": "2026-12-11",
+      "n": 2919,
+      "status": "wired",
+      "note": "Chicago Fed NFCI. High = tighter financial conditions. Already L2."
     },
     {
       "id": "baa10y",
@@ -153,13 +154,13 @@
     },
     {
       "id": "initial_claims",
-      "z": -2.2168,
-      "opposition": 2.2168,
+      "z": null,
+      "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-12-12",
-      "n": 3128,
-      "status": "wired",
-      "note": "Initial claims. High = labor stress. More coincident than WARN."
+      "last_date": null,
+      "n": 0,
+      "status": "cache_missing",
+      "note": "FRED cache missing; ClockBus returns None (no veto, no promote)"
     },
     {
       "id": "linkedin_requisitions",
@@ -273,13 +274,13 @@
     },
     {
       "id": "fedfunds",
-      "z": 2.9416,
+      "z": null,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-12-17",
-      "n": 26468,
-      "status": "wired",
-      "note": "EFFR. Pair with SOFR for plumbing spread."
+      "last_date": null,
+      "n": 0,
+      "status": "cache_missing",
+      "note": "FRED cache missing; ClockBus returns None (no veto, no promote)"
     },
     {
       "id": "rrp",
@@ -315,10 +316,9 @@
   "note": "Diagnostic. Veto flags do not promote. Do not use as s_t.",
   "fetch": {
     "VIXCLS": {
-      "ok": true,
-      "short": "vix_cls",
-      "rows": 9341,
-      "last": "2026-12-17"
+      "ok": false,
+      "rows": 0,
+      "short": "vix_cls"
     },
     "VXVCLS": {
       "ok": false,
@@ -326,9 +326,10 @@
       "short": "vxv_cls"
     },
     "T10Y2Y": {
-      "ok": false,
-      "rows": 0,
-      "short": "t10y2y"
+      "ok": true,
+      "short": "t10y2y",
+      "rows": 12634,
+      "last": "2026-12-18"
     },
     "DFII10": {
       "ok": true,
@@ -348,9 +349,10 @@
       "last": "2026-12-17"
     },
     "NFCI": {
-      "ok": false,
-      "rows": 0,
-      "short": "nfci"
+      "ok": true,
+      "short": "nfci",
+      "rows": 2919,
+      "last": "2026-12-11"
     },
     "FRGSHPUSM649NCIS": {
       "ok": false,
