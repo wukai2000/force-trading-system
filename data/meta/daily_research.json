@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-20T16:06:21Z",
+  "as_of": "2026-12-21T20:13:58Z",
   "protocol_id": "FORCE_PROTOCOL_v1.0",
   "cannot_promote": true,
   "promotion": "NOT_PERMITTED",
@@ -15,111 +15,110 @@
         "prices": {
           "VST": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-18"
+            "rows": 500,
+            "last": "2026-12-21"
           },
           "ETN": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-18"
+            "rows": 500,
+            "last": "2026-12-21"
           },
           "PWR": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-18"
+            "rows": 500,
+            "last": "2026-12-21"
           },
           "CEG": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-18"
+            "rows": 500,
+            "last": "2026-12-21"
           },
           "XLU": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-18"
+            "rows": 500,
+            "last": "2026-12-21"
           },
           "QQQ": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-18"
+            "rows": 500,
+            "last": "2026-12-21"
           },
           "XLE": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-18"
+            "rows": 500,
+            "last": "2026-12-21"
           },
           "SPY": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-18"
+            "rows": 500,
+            "last": "2026-12-21"
           },
           "VOO": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-18"
+            "rows": 500,
+            "last": "2026-12-21"
           },
           "MAGS": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-18"
+            "rows": 500,
+            "last": "2026-12-21"
           },
           "SMH": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-18"
+            "rows": 500,
+            "last": "2026-12-21"
           },
           "SPMO": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-18"
+            "rows": 500,
+            "last": "2026-12-21"
           },
           "DRAM": {
             "ok": true,
-            "rows": 181,
-            "last": "2026-12-18"
+            "rows": 182,
+            "last": "2026-12-21"
           },
           "IHF": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-18"
+            "rows": 500,
+            "last": "2026-12-21"
           },
           "IHI": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-18"
+            "rows": 500,
+            "last": "2026-12-21"
           },
           "XHS": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-18"
+            "rows": 500,
+            "last": "2026-12-21"
           },
           "XLV": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-18"
+            "rows": 500,
+            "last": "2026-12-21"
           },
           "XBI": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-18"
+            "rows": 500,
+            "last": "2026-12-21"
           },
           "IBB": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-18"
+            "rows": 500,
+            "last": "2026-12-21"
           },
           "TLT": {
             "ok": true,
-            "rows": 501,
-            "last": "2026-12-18"
+            "rows": 500,
+            "last": "2026-12-21"
           }
         },
         "macro": {
           "DTWEXBGS": {
-            "ok": true,
-            "short": "broad_usd",
-            "rows": 5250,
-            "last": "2026-12-11"
+            "ok": false,
+            "rows": 0,
+            "short": "broad_usd"
           },
           "DGS10": {
             "ok": true,
@@ -140,9 +139,10 @@
         },
         "clocks": {
           "VIXCLS": {
-            "ok": false,
-            "rows": 0,
-            "short": "vix_cls"
+            "ok": true,
+            "short": "vix_cls",
+            "rows": 9342,
+            "last": "2026-12-18"
           },
           "VXVCLS": {
             "ok": false,
@@ -166,16 +166,14 @@
             "short": "baa10y"
           },
           "BAMLH0A0HYM2": {
-            "ok": true,
-            "short": "hy_oas",
-            "rows": 786,
-            "last": "2026-12-17"
+            "ok": false,
+            "rows": 0,
+            "short": "hy_oas"
           },
           "NFCI": {
-            "ok": true,
-            "short": "nfci",
-            "rows": 2919,
-            "last": "2026-12-11"
+            "ok": false,
+            "rows": 0,
+            "short": "nfci"
           },
           "FRGSHPUSM649NCIS": {
             "ok": false,
@@ -247,7 +245,7 @@
             "dealer_positions_long_all"
           ]
         },
-        "panel": "            resid_ols  beta_XLU  ...  flow_proxy_flag phase_label\n2025-03-21  -0.004789  1.120378  ...                0     unknown\n2025-03-28  -0.029455  1.123176  ...                0     unknown\n2025-04-04   0.096552  1.127016  ...                0     unknown\n2025-04-11  -0.005399  0.609736  ...                0     unknown\n2025-04-18   0.013964  0.470737  ...                0     unknown\n...               ...       ...  ...              ...         ...\n2026-11-20   0.055248  0.515274  ...                0     unknown\n2026-11-27  -0.050354  0.411150  ...                0     unknown\n2026-12-04   0.063868  0.456274  ...                0     unknown\n2026-12-11  -0.008760  0.407726  ...                0     unknown\n2026-12-18  -0.001882  0.549105  ...                0     unknown\n\n[92 rows x 8 columns]",
+        "panel": "            resid_ols  beta_XLU  ...  flow_proxy_flag phase_label\n2025-03-28  -0.028494  1.123171  ...                0     unknown\n2025-04-04   0.096552  1.127010  ...                0     unknown\n2025-04-11  -0.005399  0.609731  ...                0     unknown\n2025-04-18   0.013964  0.470734  ...                0     unknown\n2025-04-25   0.003292  0.225522  ...                0     unknown\n...               ...       ...  ...              ...         ...\n2026-11-27  -0.050354  0.411150  ...                0     unknown\n2026-12-04   0.063868  0.456274  ...                0     unknown\n2026-12-11  -0.008760  0.407726  ...                0     unknown\n2026-12-18  -0.001882  0.549105  ...                0     unknown\n2026-12-25   0.028083  0.567684  ...                0     unknown\n\n[92 rows x 8 columns]",
         "force4_fetched": false
       }
     },
@@ -256,7 +254,7 @@
       "ok": true,
       "result": {
         "rc": 0,
-        "tail": "tic): ['VIXCLS', 'VXVCLS', 'BAA10Y', 'FRGSHPUSM649NCIS', 'RAILFRTCARLOADSD11', 'IPG2211A2N', 'AWHMAN', 'TEMPHELPS', 'ICSA', 'DRTSCILM', 'SOFR', 'DFF', 'RRPONTSYD']\nwired_cache=4 refused=10 unwired/missing=16\nveto_ids=['hy_oas', 'nfci']\nwrote /home/runner/work/force-trading-system/force-trading-system/data/meta/leading_observables.json\nCANNOT_PROMOTE. Clocks veto; they do not time r_t. Capital $0.\n"
+        "tail": "XCLS', 'VXVCLS', 'DFII10', 'BAA10Y', 'FRGSHPUSM649NCIS', 'RAILFRTCARLOADSD11', 'IPG2211A2N', 'AWHMAN', 'TEMPHELPS', 'ICSA', 'DRTSCILM', 'SOFR', 'DFF', 'RRPONTSYD']\nwired_cache=3 refused=10 unwired/missing=17\nveto_ids=['hy_oas', 'nfci']\nwrote /home/runner/work/force-trading-system/force-trading-system/data/meta/leading_observables.json\nCANNOT_PROMOTE. Clocks veto; they do not time r_t. Capital $0.\n"
       }
     },
     {
@@ -303,7 +301,7 @@
       "step": "fs0001_vault",
       "ok": true,
       "result": {
-        "as_of": "2026-12-20T16:06:21Z",
+        "as_of": "2026-12-21T20:13:58Z",
         "force_id": "FS-0001",
         "role": "historical_evidence_vault",
         "t5_ready": false,
