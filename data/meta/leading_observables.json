@@ -4,9 +4,9 @@
   "force4": "wait",
   "refuse_timing_overlay": true,
   "n_observables": 30,
-  "n_wired_cache": 3,
+  "n_wired_cache": 15,
   "n_refused": 10,
-  "n_unwired": 17,
+  "n_unwired": 5,
   "veto_ids": [
     "hy_oas",
     "nfci"
@@ -14,10 +14,10 @@
   "readings": [
     {
       "id": "hy_oas",
-      "z": 2.1835,
-      "opposition": -2.1835,
+      "z": 1.9054,
+      "opposition": -1.9054,
       "veto_flag": true,
-      "last_date": "2026-12-18",
+      "last_date": "2026-12-21",
       "n": 784,
       "status": "wired",
       "note": "ICE BofA HY OAS. High = credit stress. Already L2 extra-neutralize."
@@ -34,53 +34,53 @@
     },
     {
       "id": "baa10y",
-      "z": null,
-      "opposition": null,
+      "z": -0.4285,
+      "opposition": 0.4285,
       "veto_flag": false,
-      "last_date": null,
-      "n": 0,
-      "status": "cache_missing",
-      "note": "FRED cache missing; ClockBus returns None (no veto, no promote)"
+      "last_date": "2026-12-18",
+      "n": 10241,
+      "status": "wired",
+      "note": "Moody's Baa minus 10y. Already L2."
     },
     {
       "id": "dfii10",
-      "z": null,
-      "opposition": null,
+      "z": 1.5489,
+      "opposition": 1.5489,
       "veto_flag": false,
-      "last_date": null,
-      "n": 0,
-      "status": "cache_missing",
-      "note": "FRED cache missing; ClockBus returns None (no veto, no promote)"
+      "last_date": "2026-12-18",
+      "n": 5995,
+      "status": "wired",
+      "note": "10y TIPS. Sharp drop can veto a passing residual. Force-3 slot."
     },
     {
       "id": "t10y2y",
-      "z": -1.9598,
+      "z": -2.0072,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-12-18",
-      "n": 12634,
+      "last_date": "2026-12-21",
+      "n": 12635,
       "status": "wired",
       "note": "Curve is L2 state. Not an auto-veto. Sign is hypothesis-specific."
     },
     {
       "id": "cass_freight",
-      "z": null,
-      "opposition": null,
+      "z": 0.5762,
+      "opposition": 0.5762,
       "veto_flag": false,
-      "last_date": null,
-      "n": 0,
-      "status": "cache_missing",
-      "note": "FRED cache missing; ClockBus returns None (no veto, no promote)"
+      "last_date": "2026-11-01",
+      "n": 131,
+      "status": "wired",
+      "note": "Cass Freight Index shipments. Collapse vetoes; does not promote."
     },
     {
       "id": "rail_carloads",
-      "z": null,
-      "opposition": null,
+      "z": 0.6379,
+      "opposition": 0.6379,
       "veto_flag": false,
-      "last_date": null,
-      "n": 0,
-      "status": "cache_missing",
-      "note": "FRED cache missing; ClockBus returns None (no veto, no promote)"
+      "last_date": "2026-09-01",
+      "n": 321,
+      "status": "wired",
+      "note": "Rail freight carloads."
     },
     {
       "id": "ism_supplier_deliveries",
@@ -94,13 +94,13 @@
     },
     {
       "id": "industrial_electric",
-      "z": null,
+      "z": -0.6178,
       "opposition": null,
       "veto_flag": false,
-      "last_date": null,
-      "n": 0,
-      "status": "cache_missing",
-      "note": "FRED cache missing; ClockBus returns None (no veto, no promote)"
+      "last_date": "2026-11-01",
+      "n": 1055,
+      "status": "wired",
+      "note": "IP electric and gas utilities. More coincident than leading."
     },
     {
       "id": "port_congestion",
@@ -134,33 +134,33 @@
     },
     {
       "id": "manufacturing_hours",
-      "z": null,
-      "opposition": null,
+      "z": 1.7285,
+      "opposition": 1.7285,
       "veto_flag": false,
-      "last_date": null,
-      "n": 0,
-      "status": "cache_missing",
-      "note": "FRED cache missing; ClockBus returns None (no veto, no promote)"
+      "last_date": "2026-11-01",
+      "n": 1055,
+      "status": "wired",
+      "note": "Average weekly hours, manufacturing. Hours cut before headcount."
     },
     {
       "id": "temp_help",
-      "z": null,
-      "opposition": null,
+      "z": -0.4111,
+      "opposition": -0.4111,
       "veto_flag": false,
-      "last_date": null,
-      "n": 0,
-      "status": "cache_missing",
-      "note": "FRED cache missing; ClockBus returns None (no veto, no promote)"
+      "last_date": "2026-11-01",
+      "n": 443,
+      "status": "wired",
+      "note": "Temporary help services employment."
     },
     {
       "id": "initial_claims",
-      "z": null,
-      "opposition": null,
+      "z": -2.2168,
+      "opposition": 2.2168,
       "veto_flag": false,
-      "last_date": null,
-      "n": 0,
-      "status": "cache_missing",
-      "note": "FRED cache missing; ClockBus returns None (no veto, no promote)"
+      "last_date": "2026-12-12",
+      "n": 3128,
+      "status": "wired",
+      "note": "Initial claims. High = labor stress. More coincident than WARN."
     },
     {
       "id": "linkedin_requisitions",
@@ -254,43 +254,43 @@
     },
     {
       "id": "sloos_tighten",
-      "z": null,
-      "opposition": null,
+      "z": -0.8789,
+      "opposition": 0.8789,
       "veto_flag": false,
-      "last_date": null,
-      "n": 0,
-      "status": "cache_missing",
-      "note": "FRED cache missing; ClockBus returns None (no veto, no promote)"
+      "last_date": "2026-10-01",
+      "n": 147,
+      "status": "wired",
+      "note": "SLOOS C&I tightening, large firms. Quarterly. High = credit crunch."
     },
     {
       "id": "sofr",
-      "z": null,
+      "z": 3.1312,
       "opposition": null,
       "veto_flag": false,
-      "last_date": null,
-      "n": 0,
-      "status": "cache_missing",
-      "note": "FRED cache missing; ClockBus returns None (no veto, no promote)"
+      "last_date": "2026-12-21",
+      "n": 2177,
+      "status": "wired",
+      "note": "SOFR level is not a Force. Spread vs EFFR is the friction."
     },
     {
       "id": "fedfunds",
-      "z": null,
+      "z": 2.8807,
       "opposition": null,
       "veto_flag": false,
-      "last_date": null,
-      "n": 0,
-      "status": "cache_missing",
-      "note": "FRED cache missing; ClockBus returns None (no veto, no promote)"
+      "last_date": "2026-12-18",
+      "n": 26469,
+      "status": "wired",
+      "note": "EFFR. Pair with SOFR for plumbing spread."
     },
     {
       "id": "rrp",
-      "z": null,
+      "z": -0.3256,
       "opposition": null,
       "veto_flag": false,
-      "last_date": null,
-      "n": 0,
-      "status": "cache_missing",
-      "note": "FRED cache missing; ClockBus returns None (no veto, no promote)"
+      "last_date": "2026-12-21",
+      "n": 3392,
+      "status": "wired",
+      "note": "Overnight RRP. Sign is regime-dependent. Diagnostic."
     },
     {
       "id": "cot_tff",
@@ -316,36 +316,40 @@
   "note": "Diagnostic. Veto flags do not promote. Do not use as s_t.",
   "fetch": {
     "VIXCLS": {
-      "ok": false,
-      "rows": 0,
-      "short": "vix_cls"
+      "ok": true,
+      "short": "vix_cls",
+      "rows": 9343,
+      "last": "2026-12-21"
     },
     "VXVCLS": {
-      "ok": false,
-      "rows": 0,
-      "short": "vxv_cls"
+      "ok": true,
+      "short": "vxv_cls",
+      "rows": 4792,
+      "last": "2026-12-21"
     },
     "T10Y2Y": {
       "ok": true,
       "short": "t10y2y",
-      "rows": 12634,
-      "last": "2026-12-18"
+      "rows": 12635,
+      "last": "2026-12-21"
     },
     "DFII10": {
-      "ok": false,
-      "rows": 0,
-      "short": "dfii10"
+      "ok": true,
+      "short": "dfii10",
+      "rows": 5995,
+      "last": "2026-12-18"
     },
     "BAA10Y": {
-      "ok": false,
-      "rows": 0,
-      "short": "baa10y"
+      "ok": true,
+      "short": "baa10y",
+      "rows": 10241,
+      "last": "2026-12-18"
     },
     "BAMLH0A0HYM2": {
       "ok": true,
       "short": "hy_oas",
       "rows": 784,
-      "last": "2026-12-18"
+      "last": "2026-12-21"
     },
     "NFCI": {
       "ok": true,
@@ -354,54 +358,64 @@
       "last": "2026-12-11"
     },
     "FRGSHPUSM649NCIS": {
-      "ok": false,
-      "rows": 0,
-      "short": "cass_freight"
+      "ok": true,
+      "short": "cass_freight",
+      "rows": 131,
+      "last": "2026-11-01"
     },
     "RAILFRTCARLOADSD11": {
-      "ok": false,
-      "rows": 0,
-      "short": "rail_carloads"
+      "ok": true,
+      "short": "rail_carloads",
+      "rows": 321,
+      "last": "2026-09-01"
     },
     "IPG2211A2N": {
-      "ok": false,
-      "rows": 0,
-      "short": "industrial_electric"
+      "ok": true,
+      "short": "industrial_electric",
+      "rows": 1055,
+      "last": "2026-11-01"
     },
     "AWHMAN": {
-      "ok": false,
-      "rows": 0,
-      "short": "manufacturing_hours"
+      "ok": true,
+      "short": "manufacturing_hours",
+      "rows": 1055,
+      "last": "2026-11-01"
     },
     "TEMPHELPS": {
-      "ok": false,
-      "rows": 0,
-      "short": "temp_help"
+      "ok": true,
+      "short": "temp_help",
+      "rows": 443,
+      "last": "2026-11-01"
     },
     "ICSA": {
-      "ok": false,
-      "rows": 0,
-      "short": "initial_claims"
+      "ok": true,
+      "short": "initial_claims",
+      "rows": 3128,
+      "last": "2026-12-12"
     },
     "DRTSCILM": {
-      "ok": false,
-      "rows": 0,
-      "short": "sloos_tighten"
+      "ok": true,
+      "short": "sloos_tighten",
+      "rows": 147,
+      "last": "2026-10-01"
     },
     "SOFR": {
-      "ok": false,
-      "rows": 0,
-      "short": "sofr"
+      "ok": true,
+      "short": "sofr",
+      "rows": 2177,
+      "last": "2026-12-21"
     },
     "DFF": {
-      "ok": false,
-      "rows": 0,
-      "short": "fedfunds"
+      "ok": true,
+      "short": "fedfunds",
+      "rows": 26469,
+      "last": "2026-12-18"
     },
     "RRPONTSYD": {
-      "ok": false,
-      "rows": 0,
-      "short": "rrp"
+      "ok": true,
+      "short": "rrp",
+      "rows": 3392,
+      "last": "2026-12-21"
     }
   }
 }
