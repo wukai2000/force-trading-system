@@ -34,11 +34,11 @@
     },
     {
       "id": "baa10y",
-      "z": -0.32,
-      "opposition": 0.32,
+      "z": -0.3139,
+      "opposition": 0.3139,
       "veto_flag": false,
-      "last_date": "2026-12-22",
-      "n": 10243,
+      "last_date": "2026-12-23",
+      "n": 10244,
       "status": "wired",
       "note": "Moody's Baa minus 10y. Already L2."
     },
@@ -54,11 +54,11 @@
     },
     {
       "id": "t10y2y",
-      "z": -1.9005,
+      "z": -1.7518,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-12-23",
-      "n": 12637,
+      "last_date": "2026-12-24",
+      "n": 12638,
       "status": "wired",
       "note": "Curve is L2 state. Not an auto-veto. Sign is hypothesis-specific."
     },
@@ -284,11 +284,11 @@
     },
     {
       "id": "rrp",
-      "z": -0.1697,
+      "z": -0.2426,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-12-23",
-      "n": 3394,
+      "last_date": "2026-12-24",
+      "n": 3395,
       "status": "wired",
       "note": "Overnight RRP. Sign is regime-dependent. Diagnostic."
     },
@@ -330,8 +330,8 @@
     "T10Y2Y": {
       "ok": true,
       "short": "t10y2y",
-      "rows": 12637,
-      "last": "2026-12-23"
+      "rows": 12638,
+      "last": "2026-12-24"
     },
     "DFII10": {
       "ok": true,
@@ -342,8 +342,8 @@
     "BAA10Y": {
       "ok": true,
       "short": "baa10y",
-      "rows": 10243,
-      "last": "2026-12-22"
+      "rows": 10244,
+      "last": "2026-12-23"
     },
     "BAMLH0A0HYM2": {
       "ok": true,
@@ -414,8 +414,8 @@
     "RRPONTSYD": {
       "ok": true,
       "short": "rrp",
-      "rows": 3394,
-      "last": "2026-12-23"
+      "rows": 3395,
+      "last": "2026-12-24"
     }
   }
 }
