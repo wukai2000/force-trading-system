@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25T17:33:48Z",
+  "as_of": "2026-12-26T16:50:38Z",
   "protocol_id": "FORCE_PROTOCOL_v1.0",
   "cannot_promote": true,
   "promotion": "NOT_PERMITTED",
@@ -263,7 +263,7 @@
             "dealer_positions_long_all"
           ]
         },
-        "panel": "            resid_ols  beta_XLU  ...  flow_proxy_flag phase_label\n2025-03-28   0.009046  1.123175  ...                0     unknown\n2025-04-04   0.096552  1.127015  ...                0     unknown\n2025-04-11  -0.005399  0.609734  ...                0     unknown\n2025-04-18   0.013964  0.470737  ...                0     unknown\n2025-04-25   0.003292  0.225520  ...                0     unknown\n...               ...       ...  ...              ...         ...\n2026-11-27  -0.050354  0.411152  ...                0     unknown\n2026-12-04   0.063868  0.456277  ...                0     unknown\n2026-12-11  -0.008760  0.407730  ...                0     unknown\n2026-12-18  -0.001882  0.549107  ...                0     unknown\n2026-12-25   0.004543  0.581173  ...                0     unknown\n\n[92 rows x 8 columns]",
+        "panel": "            resid_ols  beta_XLU  ...  flow_proxy_flag phase_label\n2025-03-28   0.009046  1.123168  ...                0     unknown\n2025-04-04   0.096552  1.127008  ...                0     unknown\n2025-04-11  -0.005399  0.609730  ...                0     unknown\n2025-04-18   0.013964  0.470733  ...                0     unknown\n2025-04-25   0.003292  0.225516  ...                0     unknown\n...               ...       ...  ...              ...         ...\n2026-11-27  -0.050354  0.411152  ...                0     unknown\n2026-12-04   0.063868  0.456277  ...                0     unknown\n2026-12-11  -0.008760  0.407730  ...                0     unknown\n2026-12-18  -0.001882  0.549107  ...                0     unknown\n2026-12-25   0.004543  0.581173  ...                0     unknown\n\n[92 rows x 8 columns]",
         "force4_fetched": false
       }
     },
@@ -319,7 +319,7 @@
       "step": "fs0001_vault",
       "ok": true,
       "result": {
-        "as_of": "2026-12-25T17:33:48Z",
+        "as_of": "2026-12-26T16:50:38Z",
         "force_id": "FS-0001",
         "role": "historical_evidence_vault",
         "t5_ready": false,
