@@ -14,10 +14,10 @@
   "readings": [
     {
       "id": "hy_oas",
-      "z": 1.7188,
-      "opposition": -1.7188,
+      "z": 1.6705,
+      "opposition": -1.6705,
       "veto_flag": true,
-      "last_date": "2026-12-24",
+      "last_date": "2026-12-28",
       "n": 784,
       "status": "wired",
       "note": "ICE BofA HY OAS. High = credit stress. Already L2 extra-neutralize."
@@ -54,11 +54,11 @@
     },
     {
       "id": "t10y2y",
-      "z": -1.7518,
+      "z": -1.7378,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-12-24",
-      "n": 12638,
+      "last_date": "2026-12-28",
+      "n": 12639,
       "status": "wired",
       "note": "Curve is L2 state. Not an auto-veto. Sign is hypothesis-specific."
     },
@@ -264,11 +264,11 @@
     },
     {
       "id": "sofr",
-      "z": 3.2356,
+      "z": 3.1573,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-12-24",
-      "n": 2180,
+      "last_date": "2026-12-28",
+      "n": 2181,
       "status": "wired",
       "note": "SOFR level is not a Force. Spread vs EFFR is the friction."
     },
@@ -318,20 +318,20 @@
     "VIXCLS": {
       "ok": true,
       "short": "vix_cls",
-      "rows": 9346,
-      "last": "2026-12-24"
+      "rows": 9347,
+      "last": "2026-12-28"
     },
     "VXVCLS": {
       "ok": true,
       "short": "vxv_cls",
-      "rows": 4795,
-      "last": "2026-12-24"
+      "rows": 4796,
+      "last": "2026-12-28"
     },
     "T10Y2Y": {
       "ok": true,
       "short": "t10y2y",
-      "rows": 12638,
-      "last": "2026-12-24"
+      "rows": 12639,
+      "last": "2026-12-28"
     },
     "DFII10": {
       "ok": true,
@@ -349,7 +349,7 @@
       "ok": true,
       "short": "hy_oas",
       "rows": 784,
-      "last": "2026-12-24"
+      "last": "2026-12-28"
     },
     "NFCI": {
       "ok": true,
@@ -402,8 +402,8 @@
     "SOFR": {
       "ok": true,
       "short": "sofr",
-      "rows": 2180,
-      "last": "2026-12-24"
+      "rows": 2181,
+      "last": "2026-12-28"
     },
     "DFF": {
       "ok": true,
