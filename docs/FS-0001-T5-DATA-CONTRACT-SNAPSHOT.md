@@ -1,6 +1,6 @@
 # FS-0001 T5 data-contract report
 
-as_of: 2026-12-30T18:22:30Z
+as_of: 2026-12-31T18:32:49Z
 status: **NO_RESULT**
 T5_READY: False
 PROSECUTOR_ALLOWED: False
