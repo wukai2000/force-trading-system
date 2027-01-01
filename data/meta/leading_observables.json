@@ -33,31 +33,31 @@
     },
     {
       "id": "baa10y",
-      "z": -0.3943,
-      "opposition": 0.3943,
+      "z": -0.1934,
+      "opposition": 0.1934,
       "veto_flag": false,
-      "last_date": "2026-12-29",
-      "n": 10247,
+      "last_date": "2026-12-30",
+      "n": 10248,
       "status": "wired",
       "note": "Moody's Baa minus 10y. Already L2."
     },
     {
       "id": "dfii10",
-      "z": 1.5927,
-      "opposition": 1.5927,
+      "z": 1.6038,
+      "opposition": 1.6038,
       "veto_flag": false,
-      "last_date": "2026-12-29",
-      "n": 6001,
+      "last_date": "2026-12-30",
+      "n": 6002,
       "status": "wired",
       "note": "10y TIPS. Sharp drop can veto a passing residual. Force-3 slot."
     },
     {
       "id": "t10y2y",
-      "z": -1.4426,
+      "z": -1.4318,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-12-30",
-      "n": 12641,
+      "last_date": "2026-12-31",
+      "n": 12642,
       "status": "wired",
       "note": "Curve is L2 state. Not an auto-veto. Sign is hypothesis-specific."
     },
@@ -273,21 +273,21 @@
     },
     {
       "id": "fedfunds",
-      "z": 2.3719,
+      "z": 2.3361,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-12-29",
-      "n": 26480,
+      "last_date": "2026-12-30",
+      "n": 26481,
       "status": "wired",
       "note": "EFFR. Pair with SOFR for plumbing spread."
     },
     {
       "id": "rrp",
-      "z": -0.2702,
+      "z": 2.5654,
       "opposition": null,
       "veto_flag": false,
-      "last_date": "2026-12-30",
-      "n": 3398,
+      "last_date": "2026-12-31",
+      "n": 3399,
       "status": "wired",
       "note": "Overnight RRP. Sign is regime-dependent. Diagnostic."
     },
@@ -329,20 +329,20 @@
     "T10Y2Y": {
       "ok": true,
       "short": "t10y2y",
-      "rows": 12641,
-      "last": "2026-12-30"
+      "rows": 12642,
+      "last": "2026-12-31"
     },
     "DFII10": {
       "ok": true,
       "short": "dfii10",
-      "rows": 6001,
-      "last": "2026-12-29"
+      "rows": 6002,
+      "last": "2026-12-30"
     },
     "BAA10Y": {
       "ok": true,
       "short": "baa10y",
-      "rows": 10247,
-      "last": "2026-12-29"
+      "rows": 10248,
+      "last": "2026-12-30"
     },
     "BAMLH0A0HYM2": {
       "ok": true,
@@ -407,14 +407,14 @@
     "DFF": {
       "ok": true,
       "short": "fedfunds",
-      "rows": 26480,
-      "last": "2026-12-29"
+      "rows": 26481,
+      "last": "2026-12-30"
     },
     "RRPONTSYD": {
       "ok": true,
       "short": "rrp",
-      "rows": 3398,
-      "last": "2026-12-30"
+      "rows": 3399,
+      "last": "2026-12-31"
     }
   }
 }
